@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6f1e7;
+  --card: #fffdf8;
+  --ink: #2b2622;
+  --muted: #7d7365;
+  --line: #e6dcc8;
+  --accent: #7a1f2b;
+  --accent-soft: #f3e3e1;
+  --on-accent: #ffffff;
+  --gold: #b0842f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #171412;
+    --card: #211d1a;
+    --ink: #ece5d8;
+    --muted: #a09584;
+    --line: #38312b;
+    --accent: #d98a8f;
+    --accent-soft: #3a2426;
+    --on-accent: #1b1210;
+    --gold: #d3a955;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-gold: var(--gold);
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-display), Georgia, serif;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+button,
+a,
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
